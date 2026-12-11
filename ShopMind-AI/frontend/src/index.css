@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-background text-text-primary font-sans antialiased; }
+  * { @apply border-border; }
+}
+
+@layer components {
+  .btn-primary { @apply bg-navy text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-opacity-90 transition-all; }
+  .btn-secondary { @apply bg-surface border border-border text-text-primary px-4 py-2 rounded-md text-sm font-medium hover:bg-background transition-all; }
+  .btn-success { @apply bg-green text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-opacity-90 transition-all; }
+  .btn-danger { @apply bg-error text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-opacity-90 transition-all; }
+  .card { @apply bg-surface border border-border rounded-lg shadow-sm; }
+  .input { @apply w-full border border-border rounded-md px-3 py-2 text-sm text-text-primary placeholder:text-text-secondary focus:outline-none focus:ring-2 focus:ring-navy focus:ring-opacity-20 focus:border-navy transition-all; }
+  .label { @apply block text-sm font-medium text-text-primary mb-1; }
+  .badge { @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-medium; }
+  .badge-success { @apply badge bg-green-light text-green; }
+  .badge-warning { @apply badge bg-warning-light text-warning; }
+  .badge-error { @apply badge bg-error-light text-error; }
+  .badge-neutral { @apply badge bg-background text-text-secondary border border-border; }
+}
